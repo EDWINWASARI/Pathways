@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "907441066111",
+    "project_id": "pathways-91610",
+    "storage_bucket": "pathways-91610.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:907441066111:android:5d73aab3a22cad99c12f4a",
+        "android_client_info": {
+          "package_name": "com.example.pathways"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXB58F1Ksrk9ZbZXKAqqIguYfMiHfiBkE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
